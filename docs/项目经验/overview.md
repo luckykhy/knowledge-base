@@ -8,6 +8,6 @@ sidebar_position: 2
 
 ## 已收录文档
 
-- [项目模板](./project-template.md)
+- [项目模板](/docs/项目经验/project-template)
 
 > 💡 点击左侧边栏浏览所有文档

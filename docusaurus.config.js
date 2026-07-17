@@ -85,7 +85,7 @@ const config = {
         items: [
           {
             type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
+            sidebarId: 'knowledgeSidebar',
             position: 'left',
             label: '文档',
           },

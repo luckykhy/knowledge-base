@@ -8,7 +8,7 @@ sidebar_position: 3
 
 ## 已收录文档
 
-- [在线教程](./online-tutorials.md)
-- [必读书单](./books.md)
+- [在线教程](/docs/学习资源/online-tutorials)
+- [必读书单](/docs/学习资源/books)
 
 > 💡 点击左侧边栏浏览所有文档
