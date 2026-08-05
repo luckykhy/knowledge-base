@@ -22,6 +22,11 @@ const sidebars = {
       label: '介绍',
     },
     {
+      type: 'doc',
+      id: '如何新增笔记',
+      label: '如何新增笔记',
+    },
+    {
       type: 'category',
       label: '技术笔记',
       link: { type: 'doc', id: '技术笔记/overview' },
