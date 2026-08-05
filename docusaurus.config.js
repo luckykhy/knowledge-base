@@ -20,11 +20,15 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://khyquant.top',
+  url: 'https://wiki.khyquant.top',
   // Set the /<baseUrl>/ pathname under which your site is served
   baseUrl: '/',
   organizationName: 'luckykhy',
   projectName: 'knowledge-base',
+
+  // GitHub Pages deployment config
+  deploymentBranch: 'gh-pages',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
@@ -46,7 +50,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/luckykhy/knowledge-base/tree/gh-pages/',
+            'https://github.com/luckykhy/knowledge-base/tree/main/',
         },
         blog: {
           showReadingTime: true,
@@ -57,7 +61,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/luckykhy/knowledge-base/tree/gh-pages/',
+            'https://github.com/luckykhy/knowledge-base/tree/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
