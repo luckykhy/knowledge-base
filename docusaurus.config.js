@@ -23,6 +23,8 @@ const config = {
   url: 'https://khyquant.top',
   // Set the /<baseUrl>/ pathname under which your site is served
   baseUrl: '/',
+  organizationName: 'luckykhy',
+  projectName: 'knowledge-base',
 
   onBrokenLinks: 'throw',
 
