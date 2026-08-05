@@ -42,4 +42,4 @@ npm run serve    # 本地预览构建结果
 
 ---
 
-> 💡 **提示**：直接编辑 Markdown 文件即可更新内容，Docusaurus 会自动重新构建。
+> 直接编辑 Markdown 文件即可更新内容，Docusaurus 会自动重新构建。

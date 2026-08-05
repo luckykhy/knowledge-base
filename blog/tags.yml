@@ -8,10 +8,20 @@ hello:
   permalink: /hello
   description: Hello tag description
 
+知识库:
+  label: 知识库
+  permalink: /知识库
+  description: 知识库标签
+
 docusaurus:
   label: Docusaurus
   permalink: /docusaurus
   description: Docusaurus tag description
+
+mdx:
+  label: MDX
+  permalink: /mdx
+  description: MDX tag description
 
 hola:
   label: Hola
